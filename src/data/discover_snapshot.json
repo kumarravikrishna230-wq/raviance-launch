@@ -1,0 +1,328 @@
+{
+  "date": "29/4/2026",
+  "timestamp": 1777430776078,
+  "insight": "Today, several key trends emerged in Technology, AI, and Finance. \nIn technology, LG Display's OLED gaming panel won the 'Display of the Year' award, while SK Telecom's AI media commerce solution 'Live-to-Cart' received the 'Product of the Year Awards' at the NAB Show 2026. \nHD Hyundai deployed its first unmanned autonomous excavator, and LS Electric secured a $216.5 million contract for a data center project. \nIn finance, KB Kookmin Card issued $500 million in social ABS, and Peak XV exited MobiKwik through a block deal worth over Rs 130 crore. \nAdditionally, Seagate signaled a minimum 20% annual revenue growth target, and Booking Holdings projected 2%-4% room night growth in Q2. \nThese developments highlight significant advancements and investments in AI, technology, and finance, with a focus on innovation and growth.",
+  "articles": [
+    {
+      "title": "Samsung Bioepis and ATLATL Sign MoU to Accelerate Early-Stage Biotech Innovation in Asia-Pacific",
+      "description": "Samsung Bioepis Co., Ltd. and ATLATL Innovation Center (hereinafter referred to as",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=268688",
+      "image": "https://www.businesskorea.co.kr/news/thumbnail/202604/268688_275509_179_v150.jpg",
+      "source": "Choi Mun-hee",
+      "publishedAt": "2026-04-29 02:25:27 +0000"
+    },
+    {
+      "title": "SKT Wins NAB 2026 Award for Live-to-Cart",
+      "description": "SK Telecom announced on April 29 that it has won the ‘Product of the Year Awards’ for its AI media commerce solution, ‘Live-to-Cart,’ at the ‘NAB Show 2026,’ t",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=268708",
+      "image": "https://www.businesskorea.co.kr/news/thumbnail/202604/268708_275533_139_v150.jpg",
+      "source": "Kim Eun-jin",
+      "publishedAt": "2026-04-29 02:25:21 +0000"
+    },
+    {
+      "title": "LG Display OLED Gaming Panel Wins SID Top Award",
+      "description": "LG Display announced on April 29 that its ‘27-inch 540/720Hz (DFR) OLED Gaming Monitor’ panel has won the ‘Display of the Year’ award, the highest honor from t",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=268710",
+      "image": "https://www.businesskorea.co.kr/news/thumbnail/202604/268710_275535_515_v150.jpg",
+      "source": "Kim Eun-jin",
+      "publishedAt": "2026-04-29 02:25:19 +0000"
+    },
+    {
+      "title": "HD Hyundai Deploys First Unmanned Excavator",
+      "description": "HD Hyundai Site Solution, the intermediate holding company for HD Hyundai’s construction machinery business, has deployed an unmanned autonomous excavator at a",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=268713",
+      "image": "https://www.businesskorea.co.kr/news/thumbnail/202604/268713_275539_1232_v150.jpg",
+      "source": "Jung Min-hee",
+      "publishedAt": "2026-04-29 02:25:17 +0000"
+    },
+    {
+      "title": "KB Kookmin Card Issues $500 Million Social ABS",
+      "description": "KB Kookmin Card said it raised foreign currency funds worth about 740.0 billion won ($533.64 million) through the ABS issuance backed by credit card receivable",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=268715",
+      "image": "https://www.businesskorea.co.kr/news/thumbnail/202604/268715_275540_1255_v150.jpg",
+      "source": "Jung Suk-yee",
+      "publishedAt": "2026-04-29 02:25:15 +0000"
+    },
+    {
+      "title": "Petrol, Diesel Fresh Prices Announced: Check Latest Fuel Rates In Major Cities On April 29",
+      "description": "Crude prices have been highly volatile in recent days due to ongoing conflict, will petrol, diesel prices be hiked? Check city-wise rate list",
+      "url": "https://www.news18.com/business/economy/petrol-diesel-fresh-prices-announced-check-latest-fuel-rates-in-major-cities-on-april-29-10063022.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/1774944430_1774942547_petrol-9-2026-03-e75e417d1de7f3e7f0b98f9dbdf8733f-1200x675.jpg",
+      "source": "Aparna Deb",
+      "publishedAt": "2026-04-29 02:24:36 +0000"
+    },
+    {
+      "title": "Goldman Sachs bars Hong Kong bankers from using Anthropic AI, source says",
+      "description": "Other mainstream models such as Gemini and ChatGPT were still available to staff Read more at The Business Times.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/goldman-sachs-bars-hong-kong-bankers-using-anthropic-ai-source-says",
+      "image": "https://cassette.sphdigital.com.sg/image/businesstimes/107df88a61edaedfa769bb8a7d6d819edde91573da696d7af7b3454021412239?w=1200&f=webp",
+      "source": "Currents API",
+      "publishedAt": "2026-04-29 02:23:30 +0000"
+    },
+    {
+      "title": "Highly partisan: Plea seeks removal of ‘Singham’ IPS officer as Bengal poll observer",
+      "description": "A petition has sought the urgent removal of IPS officer Ajay Pal Sharma as police observer in South 24 Parganas. It alleges partisan conduct, intimidation and threats to candidates during polling.",
+      "url": "https://www.indiatoday.in/elections/assembly/story/ips-officer-singham-ajay-pal-sharma-petition-south-24-parganas-poll-observer-removal-2902985-2026-04-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202604/bengal-woman-alleges-crpf-raid--seeks-probe-into-ips-ajay-pal-sharma-280951563-original-sixteen-to-nine.png?VersionId=PawlrZkE5AG0k2uTgekoG8iRcgncDxtE",
+      "source": "India Today News Desk",
+      "publishedAt": "2026-04-29 02:23:16 +0000"
+    },
+    {
+      "title": "North India Gets Relief: Rain Hits Delhi At Dawn, 13 States On Alert | Check Weather In Your City",
+      "description": "The India Meteorological Department (IMD) has issued alerts for 13 states across North India, warning of thunderstorms, strong winds up to 60 km/h, and heavy rain in the days ahead",
+      "url": "https://www.news18.com/cities/new-delhi-news/today-weather-north-india-delhi-rain-alert-in-13-states-forecast-list-april-29-10062984.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/delhi-rain-april-29-2026-04-49940606dd72f2e32117d80bc60fab88-1200x675.png",
+      "source": "Sumedha Kirti; News Desk",
+      "publishedAt": "2026-04-29 02:22:30 +0000"
+    },
+    {
+      "title": "'Vaazha 2' box office collections day 28: Hashir and Savin SA's comedy drama surpasses Rs 220 crore globally | Malayalam Movie News - The Times of India",
+      "description": "‘Vaazha 2: Biopic of a Billion Bros’ continues its impressive box office journey even after nearly four weeks in theatres. The comedy-drama movie show.",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/box-office/vaazha-2-box-office-collections-day-28-hashir-and-savin-sas-comedy-drama-surpasses-rs-220-crore-globally/articleshow/130593897.cms",
+      "image": "https://static.toiimg.com/thumb/msid-130593925,width-1280,height-720,imgsize-233094,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "TOI Entertainment Desk",
+      "publishedAt": "2026-04-29 02:21:51 +0000"
+    },
+    {
+      "title": "Video ABC News Live Prime: April 28, 2026",
+      "description": "King Charles attends state dinner, former FBI Director James Comey indicted over photo, gas prices hit four-year high, “Euphoria” actress Chloe Cherry discusses show.",
+      "url": "https://abcnews.com/video/132477881/",
+      "image": "https://i.abcnewsfe.com/a/c102c240-ba56-4177-8672-dfb171268625/260427_abcnl_prime_full_hpMain_16x9.jpg?w=992",
+      "source": "ABC News",
+      "publishedAt": "2026-04-29 02:20:15 +0000"
+    },
+    {
+      "title": "FLKR ETF: A Cheap AI Exposure (NYSEARCA:FLKR)",
+      "description": "FLKR ETF offers targeted exposure to undervalued South Korean AI stocks, capped concentration, and Value-Up reforms. See here for more details.",
+      "url": "https://seekingalpha.com/article/4895438-flkr-etf-cheap-ai-exposure",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2150310807/image_2150310807.jpg?io=getty-c-w1536",
+      "source": "Ricardo Fernandez",
+      "publishedAt": "2026-04-29 02:18:31 +0000"
+    },
+    {
+      "title": "Peak XV exits MobiKwik in Rs 130 crore block deal - The Times of India",
+      "description": "India Business News: Mumbai: Peak XV Partners sold its remaining 7.7% stake in fintech MobiKwik through block deals worth over Rs 130 crore on Tuesday, completely exiting .",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/peak-xv-exits-mobikwik-in-rs-130-crore-block-deal/articleshow/130593885.cms",
+      "image": "https://static.toiimg.com/thumb/msid-130593880,width-1280,height-720,imgsize-18694,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "TNN; Apr",
+      "publishedAt": "2026-04-29 02:17:21 +0000"
+    },
+    {
+      "title": "The divided AI race nobody wins: How businesses can navigate the US-China tech divide | e27",
+      "description": "AI’s future depends on balancing US innovation and China’s scale, as businesses navigate rivalry and global interdependence",
+      "url": "https://e27.co/the-divided-ai-race-nobody-wins-how-businesses-can-navigate-the-us-china-tech-divide-20260423/",
+      "image": "https://e27.co/wp-content/uploads/2026/04/e27-37-1.png",
+      "source": "Wong Jing Ying Naomi",
+      "publishedAt": "2026-04-29 02:17:03 +0000"
+    },
+    {
+      "title": "New fire training facility in Madison County dedicated to former training officer opens - WTVQ",
+      "description": "The Richmond Fire Department celebrated the opening of a new training facility Tuesday with a dedication of the new building.",
+      "url": "https://www.wtvq.com/new-fire-training-facility-in-madison-county-dedicated-to-former-training-officer-opens/",
+      "image": "https://www.wtvq.com/content/uploads/2026/04/n/k/684582124-1372793471547649-1111504609911457337-n.jpg",
+      "source": "ABC",
+      "publishedAt": "2026-04-29 02:16:55 +0000"
+    },
+    {
+      "title": "Bitcoin, Ethereum, XRP Slide, Dogecoin Flat As 'Fear' Sentiment Prevails: Analyst Expects BTC Bull Run Be",
+      "description": "Leading cryptocurrencies fell alongside stocks on Tuesday amid a report that AI giant OpenAI reportedly missed its key targets.",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/04/52117370/bitcoin-ethereum-xrp-slide-dogecoin-flat-as-fear-sentiment-prevails-analyst-expects-btc-bull-run-before-massive-financial-crisis",
+      "image": "https://cdn.benzinga.com/files/images/story/2026/04/28/Bitcoin-And-Cryptocurrency-Investing-Con.jpeg?width=1200&height=800&fit=crop",
+      "source": "Aniket Verma",
+      "publishedAt": "2026-04-29 02:16:01 +0000"
+    },
+    {
+      "title": "Trump slams Germany’s stance on Iran, raises nuclear alarm",
+      "description": "President Trump criticized German Chancellor Friedrich Merz for his remarks on the Iran conflict, accusing him of misjudging Tehran's nuclear ambitions and misrepresenting his own position. Merz had previously stated Iran's leadership was \"humiliating\" the US and questioned Washington's strategy, hi...",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-slams-germanys-stance-on-iran-raises-nuclear-alarm/articleshow/130593849.cms",
+      "image": "https://img.etimg.com/thumb/msid-130593842,width-1200,height-630,imgsize-146514,overlay-economictimes/articleshow.jpg",
+      "source": "SECTIONS Trump slams Germany’s stance; Raises Nuclear Alarm",
+      "publishedAt": "2026-04-29 02:14:02 +0000"
+    },
+    {
+      "title": "CORRECTION – Glass Launches Cooperative Purchasing Marketplace Pilot Program for AI Solutions in Partnership with Sourcewell",
+      "description": "Glass Launches Cooperative Purchasing Marketplace Pilot Program for AI Solutions in Partnership with Sourcewell...",
+      "url": "https://www.globenewswire.com/news-release/2026/04/29/3283388/0/en/CORRECTION-Glass-Launches-Cooperative-Purchasing-Marketplace-Pilot-Program-for-AI-Solutions-in-Partnership-with-Sourcewell.html",
+      "image": "https://ml.globenewswire.com/Resource/Download/bf45070e-762c-4f08-a916-347c69f296ba",
+      "source": "GLASS",
+      "publishedAt": "2026-04-29 02:14:01 +0000"
+    },
+    {
+      "title": "Frontiers | Genetics-guided screening and biological validation identify zeylenol as a promising EGFR inhibitor in glioma",
+      "description": "IntroductionTo overcome the high attrition rates in glioma drug discovery, this study established a systematic “Genetics-to-Drug” pipeline aimed at identifyi...",
+      "url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1822595/full",
+      "image": "https://d2csxpduxe849s.cloudfront.net/media/E32629C6-9347-4F84-81FEAEF7BFA342B3/12AFEC62-10F2-4A9B-900C8422E4B53D54/511D4207-6085-4D24-9E5E56EBCA9EBCD2/WebsiteWebP_XL-FGENE_Main Visual_Purple_Website.webp",
+      "source": "Pan; Lin; Li; Yifan; Chen; Leyan; Yang; Wenzhuo; Gao; Haiqin; Hou; Yuxin; Shengxuan; Zhao; Zibing; Wang; Xinhui; Hongyu; Dong",
+      "publishedAt": "2026-04-29 02:13:00 +0000"
+    },
+    {
+      "title": "Booking projects Q2 room night growth of 2%-4% amid Middle East conflict and targeted cost actions (NASDAQ:BKNG)",
+      "description": "Booking Holdings (BKNG) Q1 2026 earnings call highlights: Middle East conflict impact, guidance changes, buybacks, AI/Connected Trip trends—read key...",
+      "url": "https://seekingalpha.com/news/4581257-booking-projects-q2-room-night-growth-of-2-percentminus-4-percent-amid-middle-east-conflict",
+      "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "source": "SA Transcript Insights Editor; SA News Editor",
+      "publishedAt": "2026-04-29 02:12:19 +0000"
+    },
+    {
+      "title": "Seagate signals minimum 20% annual revenue growth target, guides $3.45B revenue and $5 EPS for June quarter (NASDAQ:STX)",
+      "description": "Seagate (STX) Q3 FY2026 earnings call highlights: $3.1B revenue, $953M FCF, HAMR momentum, 20%+ growth target & FY2027 visibility—read now.",
+      "url": "https://seekingalpha.com/news/4581256-seagate-signals-minimum-20-percent-annual-revenue-growth-target-guides-3_45b-revenue-and-5?feed_item_type=news",
+      "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
+      "source": "SA Transcript Insights Editor; SA News Editor",
+      "publishedAt": "2026-04-29 02:12:16 +0000"
+    },
+    {
+      "title": "AI is coming for our aging parents, ready or not - The Korea Times",
+      "description": "At first glance, AI companions for lonely seniors can seem dystopian, looking less like innovation than a bleak sign of social failure. Spending a...",
+      "url": "https://www.koreatimes.co.kr/opinion/20260429/ai-is-coming-for-our-aging-parents-ready-or-not",
+      "image": "https://newsimg.koreatimes.co.kr/2026/04/27/a8792171-ec09-4eee-bae2-12ad0e8fc94b.jpg",
+      "source": "Catherine Thorbecke",
+      "publishedAt": "2026-04-29 02:12:03 +0000"
+    },
+    {
+      "title": "LS Electric wins $216.5 mil. deal from US energy firm for data center project - The Korea Times",
+      "description": "LS Electric, a Korean electrical equipment maker, said Wednesday it has secured a 319 billion-won ($216.5 million) contract to supply power distrib...",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260429/ls-electric-wins-2165-mil-deal-from-us-energy-firm-for-data-center-project",
+      "image": "https://newsimg.koreatimes.co.kr/2026/04/29/8f0d6495-2ca5-4741-a564-14318b8d864a.jpg",
+      "source": "Yonhap",
+      "publishedAt": "2026-04-29 02:12:03 +0000"
+    },
+    {
+      "title": "Kookmin University, GE Aerospace hold seminar to deepen industry-academia cooperation - The Korea Times",
+      "description": "Kookmin University is actively engaging in industry-academia collaboration to develop new technologies with businesses and research institutes. Las...",
+      "url": "https://www.koreatimes.co.kr/southkorea/others/20260429/kookmin-university-ge-aerospace-hold-seminar-to-deepen-industry-academia-cooperation",
+      "image": "https://newsimg.koreatimes.co.kr/2026/04/29/e53c15ae-b361-440d-91f1-336d90750d87.jpg",
+      "source": "Park Yoon-bae",
+      "publishedAt": "2026-04-29 02:12:03 +0000"
+    },
+    {
+      "title": "Cebu City Council OKs P800.5M supplemental budget, clears drivers' subsidy",
+      "description": "Drivers in Cebu City may soon receive financial assistance after the City Council approved the P800.54 million Supplemental Budget 1.",
+      "url": "https://cebudailynews.inquirer.net/722001/cebu-city-council-oks-p800-5m-supplemental-budget-clears-drivers-subsidy",
+      "image": "https://cebudailynews.inquirer.net/files/2023/07/IMG_3414.jpg",
+      "source": "Airam Limatog",
+      "publishedAt": "2026-04-29 02:09:00 +0000"
+    },
+    {
+      "title": "The Australians dressing pop’s biggest stars – from Taylor Swift to Beyoncé to Shakira",
+      "description": "While the reach from costuming a superstar can be ‘astronomical’, the designers who have done so say material rewards can be harder to predict",
+      "url": "https://www.theguardian.com/fashion/2026/apr/29/australian-designers-pop-stars-taylor-swift-beyonce-shakira-doja-cat",
+      "image": "https://i.guim.co.uk/img/media/8a52ff7881c57614134cbdddd5d1e2a4cceb537b/970_206_2429_1944/master/2429.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b875b051cc22961afb363bf4d79f415",
+      "source": "Lucianne Tonti",
+      "publishedAt": "2026-04-29 02:07:44 +0000"
+    },
+    {
+      "title": "Surveillance watch. How transparent are digital price tags down your grocery aisle? | Globalnews.ca",
+      "description": "Perhaps, more troubling, industry analysts say, is surveillance pricing. “Surveillance pricing is dynamic pricing on steroids,” said Sylvain Charlebois.",
+      "url": "https://globalnews.ca/news/11821110/surveillance-watch-how-transparent-are-digital-price-tags-down-your-grocery-aisle/",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/04/Digital-PT.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "source": "Anne Drewa",
+      "publishedAt": "2026-04-29 02:06:50 +0000"
+    },
+    {
+      "title": "The scale layer nobody budgeted for: How AI agents unlock growth for Asian businesses | e27",
+      "description": "AI agents help Asian businesses scale by removing operational bottlenecks while keeping human trust where it matters",
+      "url": "https://e27.co/the-scale-layer-nobody-budgeted-for-20260424/",
+      "image": "https://e27.co/wp-content/uploads/2026/04/e27-51-1.png",
+      "source": "Fathhi Mohamed",
+      "publishedAt": "2026-04-29 02:06:06 +0000"
+    },
+    {
+      "title": "'Do not consider the war over': Iran Army spokesman Amir Akraminia",
+      "description": "Iran's Army asserts the West Asian conflict remains a war despite a US ceasefire, claiming full operational control of the Strait of Hormuz. Spokesperson Amir Akraminia stated forces are highly prepared, anticipating and repelling potential ground invasions and targeting hostile aircraft. Tehran rem...",
+      "url": "https://economictimes.indiatimes.com/news/defence/do-not-consider-the-war-over-iran-army-spokesman-amir-akraminia/articleshow/130593785.cms",
+      "image": "https://img.etimg.com/thumb/msid-130593807,width-1200,height-630,imgsize-64050,overlay-etdefence/articleshow.jpg",
+      "source": "SECTIONS Iran Army spokesman Amir Akraminia ANI",
+      "publishedAt": "2026-04-29 02:04:25 +0000"
+    },
+    {
+      "title": "Deepika Padukone and Ranveer Singh's airport pics spark buzz about surprise Met Gala 2026 appearance | - The Times of India",
+      "description": "Speculation is mounting around whether pregnant actress Deepika Padukone and her husband Ranveer Singh will make a high-profile appearance at this yea.",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/deepika-padukone-and-ranveer-singhs-airport-pics-spark-buzz-about-surprise-met-gala-2026-appearance/articleshow/130593552.cms",
+      "image": "https://static.toiimg.com/thumb/msid-130593605,width-1280,height-720,imgsize-74126,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "source": "TOI Entertainment Desk",
+      "publishedAt": "2026-04-29 02:04:04 +0000"
+    },
+    {
+      "title": "Delhi-NCR wakes up to rain, thunderstorm brings relief from scorching heat, check full forecast here",
+      "description": "After nearly a week of punishing heat that saw the mercury flirt with the 44°C mark, residents of the national capital finally breathed a sigh of relief this morning.",
+      "url": "https://www.dnaindia.com/india/report-delhi-ncr-wakes-up-to-rain-thunderstorm-brings-relief-from-scorching-heat-check-full-forecast-here-3208156",
+      "image": "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/04/29/2747355-rain-brings-relief-in-delhi.jpg",
+      "source": "ANI Updated Apr",
+      "publishedAt": "2026-04-29 02:04:00 +0000"
+    },
+    {
+      "title": "Gujarat civic polls results: BJP’s 30-year grip holds firm, rivals fail to catch up",
+      "description": "The Gujarat local body results underline the BJP’s enduring dominance, raising questions about the opposition’s relevance after three decades in power. The party swept most civic bodies, winning all 15 corporations and a vast majority of municipalities and panchayats, far outpacing Congress and AAP ...",
+      "url": "https://www.indiatoday.in/elections/municipal-corporation/story/gujarat-civic-polls-municipal-corporation-results-bjp-dominance-intact-rivals-fail-to-catch-up-2902982-2026-04-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202604/gujarat-chief-minister-bhupendra-patel--centre--deputy-chief-minister-harsh-sanghavi--left--and-guja-29570691-16x9_0.jpg?VersionId=XfCMfZW6llguXHU1_Rq4OHejnfJlcM2R",
+      "source": "Brijesh Doshi",
+      "publishedAt": "2026-04-29 02:02:22 +0000"
+    },
+    {
+      "title": "Build Your First MCP Server in Python in 10 Minutes",
+      "description": "A quick, code-first guide to building a working MCP server in Python — no boilerplate, just the essentials.",
+      "url": "https://dev.to/nebulagg/build-your-first-mcp-server-in-python-in-10-minutes-2eij",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fwmzkucu7q1kyr8xfhazz.png",
+      "source": "Nebula",
+      "publishedAt": "2026-04-29 02:02:22 +0000"
+    },
+    {
+      "title": "How to build a Salesforce governance framework from scratch",
+      "description": "Let's cut through the noise: most Salesforce failures aren't about the platform—they're about missing...",
+      "url": "https://dev.to/orgdocdev/how-to-build-a-salesforce-governance-framework-from-scratch-66p",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fq9lbek8iuymjob2p7if2.png",
+      "source": "Demo",
+      "publishedAt": "2026-04-29 02:02:06 +0000"
+    },
+    {
+      "title": "Common Salesforce admin mistakes that cost companies money",
+      "description": "As a Salesforce admin who’s managed orgs for Fortune 500 companies in healthcare, finance, and...",
+      "url": "https://dev.to/orgdocdev/common-salesforce-admin-mistakes-that-cost-companies-money-511n",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F0mmwbfljjmw6x95nrrzu.png",
+      "source": "Demo",
+      "publishedAt": "2026-04-29 02:02:01 +0000"
+    },
+    {
+      "title": "Argentina expects to raise $2 billion from privatizations this year, says Minister Caputo",
+      "description": "Argentina's Economy Minister Luis Caputo announced on Tuesday that the state expects to raise around $2 billion before year-end through a package of privatizations and concessions of public companies, in what constitutes one of the pillars of President Javier Milei's economic program and a central c...",
+      "url": "https://en.mercopress.com/2026/04/29/argentina-expects-to-raise-2-billion-from-privatizations-this-year-says-minister-caputo",
+      "image": "https://en.mercopress.com/data/cache/noticias/109959/600x315/cap.jpg",
+      "source": "Currents API",
+      "publishedAt": "2026-04-29 02:02:00 +0000"
+    },
+    {
+      "title": "Pokiri, Darling, Ghilli: Why iconic South blockbusters deserve pan-India re-run",
+      "description": "Re-released Telugu films are drawing huge crowds and turning screenings into fan-led celebrations. The trend is reviving older titles, but fans outside the South remain largely on the sidelines.",
+      "url": "https://www.indiatoday.in/movies/regional-cinema/story/pokiri-darling-ghilli-why-iconic-south-blockbusters-deserve-pan-india-re-run-2902290-2026-04-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202604/south-re-releases-smash-box-office-274128445-16x9_0.jpg?VersionId=.fR5fycpxy0Kjpsz73uT5QWsChEbf7P_",
+      "source": "Anisha Rao",
+      "publishedAt": "2026-04-29 02:00:00 +0000"
+    },
+    {
+      "title": "How to get 80 grams of protein daily with easy Indian meals",
+      "description": "A nutrition guide shows how everyday Indian meals can provide around 80g of protein a day. It argues that smarter planning, not costly supplements, can close common protein gaps.",
+      "url": "https://www.indiatoday.in/health/story/how-to-get-80-grams-of-protein-daily-with-easy-indian-meals-2902519-2026-04-29",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202604/indian-girl-preparing-food-magnificent-young-woman-preparing-delicious-home-cooked-traditional-meal-204202678-16x9.jpg?VersionId=qejKgJp7vVVl173ZyGO_BXH1TwD1mKTT",
+      "source": "India Today Health Desk",
+      "publishedAt": "2026-04-29 02:00:00 +0000"
+    },
+    {
+      "title": "India’s Supply Chain Risk Grows As China Supplies 30% Of Industrial Goods, Flags GTRI",
+      "description": "GTRI warns India is heavily dependent on China for industrial goods, with 30 percent of imports from China, 98.5 percent industrial, risking supply chain disruption",
+      "url": "https://www.news18.com/business/economy/indias-supply-chain-risk-grows-as-china-supplies-30-of-industrial-goods-flags-gtri-ws-el-10062982.html",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/image-2026-04-51117c56aa87171696a4b162e1ae54ac-1200x675.jpg",
+      "source": "Varun Yadav",
+      "publishedAt": "2026-04-29 01:58:39 +0000"
+    },
+    {
+      "title": "Kartik Karkera, one of India’s top marathoners, on the advantage of a Super Shoe",
+      "description": "'If I get the latest version I will be about three minutes faster': The prototype shoes are sometimes not released in the market, he says",
+      "url": "https://indianexpress.com/article/sports/kartik-karkera-super-shoe-sabastian-sawe-london-marathon-adidas-adizero-adios-pro-evo-3-10661074/",
+      "image": "https://images.indianexpress.com/2026/04/kartik-karkera-siwe-shoe-pti-ap.jpg",
+      "source": "Nihal Koshie; Rohit Mundayur",
+      "publishedAt": "2026-04-29 01:45:45 +0000"
+    }
+  ],
+  "source": "currents"
+}

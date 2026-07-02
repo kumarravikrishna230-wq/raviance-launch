@@ -1,0 +1,36 @@
+{
+  "name": "ai-search-backend",
+  "version": "0.1.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon --watch src --exec node src/index.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "axios": "^1.15.2",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "exa-js": "^2.12.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "@vitalets/google-translate-api": "^8.0.0",
+    "transliteration": "^2.6.1",
+    "google-auth-library": "^10.6.2",
+    "googleapis": "^171.4.0",
+    "lru-cache": "^10.0.0",
+    "node-cron": "^4.2.1",
+    "p-queue": "^7.3.0",
+    "puppeteer": "^24.42.0",
+    "razorpay": "^2.9.6",
+    "socket.io": "^4.8.3",
+    "string-similarity": "^4.0.4",
+    "stripe": "^22.1.1",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
